@@ -183,3 +183,50 @@ The application successfully retrieved relevant policy information, provided sou
 - Answers depend on the quality and coverage of the supplied policy documents.
 - Groq API access requires an internet connection and a valid API key.
 - The sample policies are generated data, not official Bright Future School policies.
+
+
+
+
+
+## Task 3 – Automated Evaluation
+
+The application includes a fixed evaluation set of 30 questions:
+
+- 22 answerable questions based on the sample school policies.
+- 8 unanswerable questions to test whether the application refuses unsupported requests.
+
+### Evaluation Results
+
+| Metric | Baseline | Latest |
+|---|---:|---:|
+| Answer accuracy | 81.82% | 100.00% |
+| Retrieved source accuracy | 100.00% | 100.00% |
+| Refusal accuracy | 100.00% | 100.00% |
+
+### How to Run the Evaluation
+
+Activate the virtual environment and run:
+
+```powershell
+python scripts/evaluate.py
+```
+
+The evaluation results are saved automatically to:
+
+`data/evaluation_results.json`
+
+The original baseline is preserved in:
+
+`data/evaluation_baseline.json`
+
+### Scoring Method
+
+- **Answer accuracy:** Checks whether at least 50% of the expected answer keywords appear in the generated answer, provided the answer is not classified as a refusal.
+- **Retrieved source accuracy:** Checks whether the expected document and page appear among the top three retrieved results.
+- **Refusal accuracy:** Checks whether the application refuses questions that cannot be answered from the provided policies.
+
+These automated keyword and retrieval checks are approximate measures and do not replace manual review of answer quality and citations.
+
+### Limitations
+
+The evaluation uses a small sample of generated school policies. Results may vary with changes to the language model, retrieval system, or evaluation questions. The scores should not be interpreted as a guarantee of perfect accuracy.
