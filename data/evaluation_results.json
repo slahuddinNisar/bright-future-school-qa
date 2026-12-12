@@ -4,7 +4,7 @@
         "answerable_questions": 22,
         "unanswerable_questions": 8,
         "answer_accuracy_percent": 100.0,
-        "source_accuracy_percent": 100.0,
+        "source_accuracy_percent": 95.45,
         "refusal_accuracy_percent": 100.0
     },
     "results": [
@@ -13,7 +13,7 @@
             "question": "What happens if a student is absent for more than three consecutive school days?",
             "answerable": true,
             "expected_answer": "Parents or guardians must provide a medical certificate or suitable explanation when the student returns.",
-            "actual_answer": "If a student is absent for more than three consecutive school days, the parents or guardians must provide a medical certificate or another suitable explanation when the student returns. 【attendance_policy.pdf, p. 1】",
+            "actual_answer": "If a student is absent for more than three consecutive school days, the parents or guardians must provide a medical certificate or another suitable explanation when the student returns to school. 【attendance_policy.pdf, p. 1】",
             "expected_document": "attendance_policy.pdf",
             "expected_page": 1,
             "retrieved_sources": [
@@ -26,17 +26,12 @@
                     "document": "attendance_policy.pdf",
                     "page": 1,
                     "score": 0.675
-                },
-                {
-                    "document": "student_leave_policy.pdf",
-                    "page": 2,
-                    "score": 0.545
                 }
             ],
             "answer_correct": true,
             "source_correct": true,
             "refusal_correct": null,
-            "response_time_seconds": 12.94
+            "response_time_seconds": 3.91
         },
         {
             "id": 2,
@@ -56,24 +51,19 @@
                     "document": "fees_policy.pdf",
                     "page": 1,
                     "score": 0.663
-                },
-                {
-                    "document": "fees_policy.pdf",
-                    "page": 2,
-                    "score": 0.618
                 }
             ],
             "answer_correct": true,
             "source_correct": true,
             "refusal_correct": null,
-            "response_time_seconds": 5.84
+            "response_time_seconds": 3.22
         },
         {
             "id": 3,
             "question": "What happens when school fees are paid late?",
             "answerable": true,
             "expected_answer": "The accounts department may send a reminder for late payment.",
-            "actual_answer": "When a payment is not received by the due date, the accounts department may send a reminder to the parent or guardian, and parents who are having financial difficulties are advised to contact the school. 【fees_policy.pdf, page 1】",
+            "actual_answer": "When a fee is not received by the due date, the accounts department may send a reminder to the parent or guardian, and parents who are having financial difficulties are advised to contact the school. 【fees_policy.pdf, p. 1】",
             "expected_document": "fees_policy.pdf",
             "expected_page": 1,
             "retrieved_sources": [
@@ -86,24 +76,19 @@
                     "document": "fees_policy.pdf",
                     "page": 2,
                     "score": 0.636
-                },
-                {
-                    "document": "fees_policy.pdf",
-                    "page": 1,
-                    "score": 0.55
                 }
             ],
             "answer_correct": true,
             "source_correct": true,
             "refusal_correct": null,
-            "response_time_seconds": 8.68
+            "response_time_seconds": 2.57
         },
         {
             "id": 4,
             "question": "What should a parent do if a student misses an examination due to illness?",
             "answerable": true,
             "expected_answer": "The parent or guardian should contact the school office as soon as possible.",
-            "actual_answer": "If a student cannot attend an examination because of illness, the parent or guardian should promptly inform the school (e.g., contact the school office) to report the absence. 【exams_policy.pdf, p. 1】",
+            "actual_answer": "If a student cannot attend an examination because of illness, a parent or guardian should contact the school (or the appropriate exam coordinator) to inform them of the situation. 【exams_policy.pdf, p. 1】",
             "expected_document": "exams_policy.pdf",
             "expected_page": 1,
             "retrieved_sources": [
@@ -116,24 +101,19 @@
                     "document": "attendance_policy.pdf",
                     "page": 1,
                     "score": 0.567
-                },
-                {
-                    "document": "student_leave_policy.pdf",
-                    "page": 1,
-                    "score": 0.538
                 }
             ],
             "answer_correct": true,
             "source_correct": true,
             "refusal_correct": null,
-            "response_time_seconds": 9.62
+            "response_time_seconds": 2.81
         },
         {
             "id": 5,
             "question": "What disciplinary actions can be taken for student misbehaviour?",
             "answerable": true,
             "expected_answer": "Disciplinary actions may include verbal warnings, parent-teacher meetings and written warnings.",
-            "actual_answer": "The school can respond to misbehaviour with a range of measures that increase with the seriousness of the conduct, including **verbal warnings, parent meetings, written warnings, or other appropriate disciplinary measures**【behaviour_policy.pdf, p. 1】.",
+            "actual_answer": "The school can respond to misbehaviour with a range of measures that increase with the seriousness of the conduct, including verbal warnings, parent meetings, written warnings, or other appropriate disciplinary actions【behaviour_policy.pdf, p. 1】.",
             "expected_document": "behaviour_policy.pdf",
             "expected_page": 1,
             "retrieved_sources": [
@@ -146,24 +126,19 @@
                     "document": "behaviour_policy.pdf",
                     "page": 1,
                     "score": 0.589
-                },
-                {
-                    "document": "it_use_policy.pdf",
-                    "page": 2,
-                    "score": 0.567
                 }
             ],
             "answer_correct": true,
             "source_correct": true,
             "refusal_correct": null,
-            "response_time_seconds": 8.95
+            "response_time_seconds": 2.53
         },
         {
             "id": 6,
             "question": "Are students allowed to use personal devices at school?",
             "answerable": true,
             "expected_answer": "Personal devices require permission from authorised staff.",
-            "actual_answer": "Yes. Students may use personal mobile phones, tablets, or other electronic devices at school **only when permission has been granted by an authorised staff member**【it_use_policy.pdf, p. 1】.",
+            "actual_answer": "Students may use personal mobile phones, tablets, or other electronic devices at school **only when permission has been granted by an authorised staff member**【it_use_policy.pdf, p. 1】.",
             "expected_document": "it_use_policy.pdf",
             "expected_page": 1,
             "retrieved_sources": [
@@ -176,24 +151,19 @@
                     "document": "exams_policy.pdf",
                     "page": 1,
                     "score": 0.618
-                },
-                {
-                    "document": "it_use_policy.pdf",
-                    "page": 1,
-                    "score": 0.55
                 }
             ],
             "answer_correct": true,
             "source_correct": true,
             "refusal_correct": null,
-            "response_time_seconds": 5.25
+            "response_time_seconds": 2.37
         },
         {
             "id": 7,
             "question": "Who should a student report a safeguarding concern to?",
             "answerable": true,
             "expected_answer": "The designated safeguarding lead or school administration.",
-            "actual_answer": "A student should report a safeguarding concern to the **designated safeguarding lead or the school administration**.【Source 2, safeguarding_policy.pdf, page 1】",
+            "actual_answer": "A student should report a safeguarding concern to the **designated safeguarding lead or the school administration**【safeguarding_policy.pdf, p. 1】.",
             "expected_document": "safeguarding_policy.pdf",
             "expected_page": 1,
             "retrieved_sources": [
@@ -206,24 +176,19 @@
                     "document": "safeguarding_policy.pdf",
                     "page": 1,
                     "score": 0.747
-                },
-                {
-                    "document": "it_use_policy.pdf",
-                    "page": 2,
-                    "score": 0.594
                 }
             ],
             "answer_correct": true,
             "source_correct": true,
             "refusal_correct": null,
-            "response_time_seconds": 4.06
+            "response_time_seconds": 2.54
         },
         {
             "id": 8,
             "question": "What documents are required for student admission?",
             "answerable": true,
             "expected_answer": "An admission application, birth certificate or ID, previous school records, recent photographs and parent or guardian contact details.",
-            "actual_answer": "The required admission documents are:\n\n- The school’s admission application form  \n- The student’s birth certificate or other identification  \n- Previous school records  \n- Recent photographs of the student  \n- Parent or guardian contact details  \n\n**Source:** admissions_policy.pdf, page 1 (see the “Required Documents” section).",
+            "actual_answer": "The admission process requires the following documents:\n\n- The school’s admission application form  \n- The student’s birth certificate or other identification  \n- Previous school records  \n- Recent photographs of the student  \n- Parent or guardian contact details  \n\n**Source:** admissions_policy.pdf, page 1.",
             "expected_document": "admissions_policy.pdf",
             "expected_page": 1,
             "retrieved_sources": [
@@ -236,24 +201,19 @@
                     "document": "admissions_policy.pdf",
                     "page": 1,
                     "score": 0.559
-                },
-                {
-                    "document": "admissions_policy.pdf",
-                    "page": 2,
-                    "score": 0.43
                 }
             ],
             "answer_correct": true,
             "source_correct": true,
             "refusal_correct": null,
-            "response_time_seconds": 3.41
+            "response_time_seconds": 2.59
         },
         {
             "id": 9,
             "question": "What information should parents include in a student leave request?",
             "answerable": true,
             "expected_answer": "The student's name, class, reason for leave, and requested dates.",
-            "actual_answer": "Parents should include **the student’s name, the class, the reason for the leave, and the requested dates** in a leave request. 【student_leave_policy.pdf, p. 1】【student_leave_policy.pdf, p. 1】",
+            "actual_answer": "Parents should include **the student’s name, the class, the reason for the leave, and the requested dates** in a leave request. 【student_leave_policy.pdf, p.1】【student_leave_policy.pdf, p.1】",
             "expected_document": "student_leave_policy.pdf",
             "expected_page": 1,
             "retrieved_sources": [
@@ -266,24 +226,19 @@
                     "document": "student_leave_policy.pdf",
                     "page": 1,
                     "score": 0.611
-                },
-                {
-                    "document": "student_leave_policy.pdf",
-                    "page": 1,
-                    "score": 0.539
                 }
             ],
             "answer_correct": true,
             "source_correct": true,
             "refusal_correct": null,
-            "response_time_seconds": 3.4
+            "response_time_seconds": 2.44
         },
         {
             "id": 10,
             "question": "When may a medical certificate be required for student leave?",
             "answerable": true,
             "expected_answer": "A medical certificate may be required for medical leave exceeding three consecutive days.",
-            "actual_answer": "A medical certificate can be required when a student’s medical leave (or absence) lasts **more than three consecutive school days**【student_leave_policy.pdf, p.1】【attendance_policy.pdf, p.1】.",
+            "actual_answer": "A medical certificate can be required when the student’s medical leave (or absence) lasts **more than three consecutive school days**【student_leave_policy.pdf, p.1】【attendance_policy.pdf, p.1】.",
             "expected_document": "student_leave_policy.pdf",
             "expected_page": 1,
             "retrieved_sources": [
@@ -296,17 +251,12 @@
                     "document": "attendance_policy.pdf",
                     "page": 1,
                     "score": 0.537
-                },
-                {
-                    "document": "student_leave_policy.pdf",
-                    "page": 1,
-                    "score": 0.457
                 }
             ],
             "answer_correct": true,
             "source_correct": true,
             "refusal_correct": null,
-            "response_time_seconds": 3.15
+            "response_time_seconds": 2.97
         },
         {
             "id": 11,
@@ -326,24 +276,19 @@
                     "document": "student_leave_policy.pdf",
                     "page": 1,
                     "score": 0.559
-                },
-                {
-                    "document": "student_leave_policy.pdf",
-                    "page": 2,
-                    "score": 0.555
                 }
             ],
             "answer_correct": true,
             "source_correct": true,
             "refusal_correct": null,
-            "response_time_seconds": 3.98
+            "response_time_seconds": 2.52
         },
         {
             "id": 12,
             "question": "Are mobile phones allowed during examinations?",
             "answerable": true,
             "expected_answer": "Mobile phones and smart devices are prohibited during examinations unless an exemption is given.",
-            "actual_answer": "Mobile phones are **not allowed** during examinations unless the examination supervisor specifically permits them. 【exams_policy.pdf, p. 1】【exams_policy.pdf, p. 1】",
+            "actual_answer": "Mobile phones are **not allowed** during examinations unless the examination supervisor gives explicit permission. The exams policy states that “Mobile phones, smart devices, notes, and other unauthorised materials must not be used during examinations unless specifically permitted by the examination supervisor.” 【exams_policy.pdf, p. 1】",
             "expected_document": "it_use_policy.pdf",
             "expected_page": 1,
             "retrieved_sources": [
@@ -356,17 +301,12 @@
                     "document": "exams_policy.pdf",
                     "page": 1,
                     "score": 0.592
-                },
-                {
-                    "document": "it_use_policy.pdf",
-                    "page": 1,
-                    "score": 0.491
                 }
             ],
             "answer_correct": true,
-            "source_correct": true,
+            "source_correct": false,
             "refusal_correct": null,
-            "response_time_seconds": 3.06
+            "response_time_seconds": 2.82
         },
         {
             "id": 13,
@@ -386,24 +326,19 @@
                     "document": "exams_policy.pdf",
                     "page": 1,
                     "score": 0.514
-                },
-                {
-                    "document": "safeguarding_policy.pdf",
-                    "page": 2,
-                    "score": 0.471
                 }
             ],
             "answer_correct": true,
             "source_correct": true,
             "refusal_correct": null,
-            "response_time_seconds": 3.65
+            "response_time_seconds": 2.44
         },
         {
             "id": 14,
             "question": "Is a verbal warning listed as a possible disciplinary action?",
             "answerable": true,
             "expected_answer": "Verbal warnings.",
-            "actual_answer": "Yes. The behaviour policy states that, depending on the seriousness of the behaviour, the school may use **verbal warnings** (along with other measures such as parent meetings and written warnings)【behaviour_policy.pdf, p. 1】.",
+            "actual_answer": "Yes. The policy lists verbal warnings as one of the possible disciplinary actions 【behaviour_policy.pdf, p. 1】.",
             "expected_document": "behaviour_policy.pdf",
             "expected_page": 1,
             "retrieved_sources": [
@@ -416,24 +351,19 @@
                     "document": "behaviour_policy.pdf",
                     "page": 1,
                     "score": 0.413
-                },
-                {
-                    "document": "it_use_policy.pdf",
-                    "page": 2,
-                    "score": 0.388
                 }
             ],
             "answer_correct": true,
             "source_correct": true,
             "refusal_correct": null,
-            "response_time_seconds": 4.48
+            "response_time_seconds": 2.45
         },
         {
             "id": 15,
             "question": "Can a parent-teacher meeting be used as a disciplinary measure?",
             "answerable": true,
             "expected_answer": "Yes, parent-teacher meetings are listed as a possible disciplinary action.",
-            "actual_answer": "Yes. The behaviour policy states that, depending on the seriousness of the behaviour, the school may use “parent meetings” as one of its disciplinary measures【behaviour_policy.pdf, p. 1】.",
+            "actual_answer": "Yes. The school’s behaviour policy states that, depending on the seriousness of the behaviour, “the school may use verbal warnings, **parent meetings**, written warnings, or other appropriate disciplinary measures”【behaviour_policy.pdf, p. 1】.",
             "expected_document": "behaviour_policy.pdf",
             "expected_page": 1,
             "retrieved_sources": [
@@ -446,24 +376,19 @@
                     "document": "exams_policy.pdf",
                     "page": 1,
                     "score": 0.514
-                },
-                {
-                    "document": "student_leave_policy.pdf",
-                    "page": 2,
-                    "score": 0.417
                 }
             ],
             "answer_correct": true,
             "source_correct": true,
             "refusal_correct": null,
-            "response_time_seconds": 3.02
+            "response_time_seconds": 2.65
         },
         {
             "id": 16,
             "question": "Who should handle a safeguarding concern?",
             "answerable": true,
             "expected_answer": "The designated safeguarding lead or school administration.",
-            "actual_answer": "A safeguarding concern should be reported to the designated safeguarding lead or to school administration, who are the appropriate responsible staff members to review and act on the concern【Source 2, p. 1】.",
+            "actual_answer": "Safeguarding concerns should be handled by the designated safeguarding lead or school administration (i.e., the appropriate responsible staff member).【safeguarding_policy.pdf, p.1】【safeguarding_policy.pdf, p.1】",
             "expected_document": "safeguarding_policy.pdf",
             "expected_page": 1,
             "retrieved_sources": [
@@ -476,24 +401,19 @@
                     "document": "safeguarding_policy.pdf",
                     "page": 1,
                     "score": 0.601
-                },
-                {
-                    "document": "safeguarding_policy.pdf",
-                    "page": 2,
-                    "score": 0.44
                 }
             ],
             "answer_correct": true,
             "source_correct": true,
             "refusal_correct": null,
-            "response_time_seconds": 3.15
+            "response_time_seconds": 2.27
         },
         {
             "id": 17,
             "question": "Does the admission process require previous school records?",
             "answerable": true,
             "expected_answer": "Yes, previous school records are among the required admission documents.",
-            "actual_answer": "Yes. The admission process may require applicants to provide previous school records as part of the required documents 【admissions_policy.pdf, p. 1】.",
+            "actual_answer": "Yes. The admission process may require applicants to provide previous school records as part of the required documents 【admissions_policy.pdf, page 1】.",
             "expected_document": "admissions_policy.pdf",
             "expected_page": 1,
             "retrieved_sources": [
@@ -506,24 +426,19 @@
                     "document": "admissions_policy.pdf",
                     "page": 1,
                     "score": 0.532
-                },
-                {
-                    "document": "admissions_policy.pdf",
-                    "page": 1,
-                    "score": 0.501
                 }
             ],
             "answer_correct": true,
             "source_correct": true,
             "refusal_correct": null,
-            "response_time_seconds": 3.16
+            "response_time_seconds": 2.55
         },
         {
             "id": 18,
             "question": "Which documents may applicants be asked to provide for student admission?",
             "answerable": true,
             "expected_answer": "Applicants may be asked to provide a birth certificate or other identification, previous school records, recent photographs, and parent or guardian contact details.",
-            "actual_answer": "Applicants may be asked to provide:\n\n- The student’s birth certificate or other identification  \n- Previous school records  \n- Recent photographs  \n- Parent or guardian contact details  \n\n**Source:** admissions_policy.pdf, page 1.",
+            "actual_answer": "Applicants may be asked to provide:\n\n- The student’s birth certificate or other identification  \n- Previous school records  \n- Recent photographs  \n- Parent or guardian contact details  \n\n**Source:** *admissions_policy.pdf*, page 1.",
             "expected_document": "admissions_policy.pdf",
             "expected_page": 1,
             "retrieved_sources": [
@@ -536,24 +451,19 @@
                     "document": "admissions_policy.pdf",
                     "page": 1,
                     "score": 0.588
-                },
-                {
-                    "document": "admissions_policy.pdf",
-                    "page": 2,
-                    "score": 0.484
                 }
             ],
             "answer_correct": true,
             "source_correct": true,
             "refusal_correct": null,
-            "response_time_seconds": 2.86
+            "response_time_seconds": 2.25
         },
         {
             "id": 19,
             "question": "What should parents provide when a student returns after an extended absence?",
             "answerable": true,
             "expected_answer": "A medical certificate or suitable explanation should be provided.",
-            "actual_answer": "When a student returns after an extended absence (more than three consecutive school days), parents or guardians must provide a medical certificate or another suitable explanation. 【attendance_policy.pdf, p. 1】",
+            "actual_answer": "Parents must give a medical certificate or another suitable explanation when the student returns after an absence of more than three consecutive school days. 【attendance_policy.pdf, p. 1】",
             "expected_document": "attendance_policy.pdf",
             "expected_page": 1,
             "retrieved_sources": [
@@ -566,17 +476,12 @@
                     "document": "attendance_policy.pdf",
                     "page": 1,
                     "score": 0.621
-                },
-                {
-                    "document": "student_leave_policy.pdf",
-                    "page": 1,
-                    "score": 0.555
                 }
             ],
             "answer_correct": true,
             "source_correct": true,
             "refusal_correct": null,
-            "response_time_seconds": 2.96
+            "response_time_seconds": 2.16
         },
         {
             "id": 20,
@@ -596,24 +501,19 @@
                     "document": "fees_policy.pdf",
                     "page": 2,
                     "score": 0.669
-                },
-                {
-                    "document": "fees_policy.pdf",
-                    "page": 1,
-                    "score": 0.588
                 }
             ],
             "answer_correct": true,
             "source_correct": true,
             "refusal_correct": null,
-            "response_time_seconds": 2.95
+            "response_time_seconds": 2.41
         },
         {
             "id": 21,
             "question": "What should a parent do if their child cannot attend an examination because of illness?",
             "answerable": true,
             "expected_answer": "The parent or guardian should contact the school office as soon as possible.",
-            "actual_answer": "If a student cannot attend an examination because of illness, the parent or guardian should contact the school office as soon as possible. 【exams_policy.pdf, p. 1】【exams_policy.pdf, p. 1】",
+            "actual_answer": "If a student cannot attend an examination because of illness (or an emergency), the parent or guardian should contact the school office as soon as possible. 【exams_policy.pdf, p. 1】【exams_policy.pdf, p. 1】",
             "expected_document": "exams_policy.pdf",
             "expected_page": 1,
             "retrieved_sources": [
@@ -626,24 +526,19 @@
                     "document": "exams_policy.pdf",
                     "page": 1,
                     "score": 0.522
-                },
-                {
-                    "document": "student_leave_policy.pdf",
-                    "page": 1,
-                    "score": 0.522
                 }
             ],
             "answer_correct": true,
             "source_correct": true,
             "refusal_correct": null,
-            "response_time_seconds": 3.4
+            "response_time_seconds": 2.58
         },
         {
             "id": 22,
             "question": "What determines which disciplinary action the school may use?",
             "answerable": true,
             "expected_answer": "The seriousness of the behaviour.",
-            "actual_answer": "The school chooses a disciplinary measure based on **how serious the behaviour is** – more serious conduct leads to stronger actions such as parent meetings or written warnings, while less serious conduct may result in verbal warnings or other appropriate measures. 【behaviour_policy.pdf, p.1】",
+            "actual_answer": "The school selects a disciplinary measure based on **how serious the behaviour is** – more serious conduct leads to stronger actions, while less serious conduct may result in verbal warnings, parent meetings, written warnings, or other appropriate measures. 【behaviour_policy.pdf, p.1】",
             "expected_document": "behaviour_policy.pdf",
             "expected_page": 1,
             "retrieved_sources": [
@@ -656,17 +551,12 @@
                     "document": "it_use_policy.pdf",
                     "page": 2,
                     "score": 0.531
-                },
-                {
-                    "document": "safeguarding_policy.pdf",
-                    "page": 2,
-                    "score": 0.527
                 }
             ],
             "answer_correct": true,
             "source_correct": true,
             "refusal_correct": null,
-            "response_time_seconds": 2.95
+            "response_time_seconds": 2.67
         },
         {
             "id": 23,
@@ -686,17 +576,12 @@
                     "document": "exams_policy.pdf",
                     "page": 2,
                     "score": 0.295
-                },
-                {
-                    "document": "fees_policy.pdf",
-                    "page": 1,
-                    "score": 0.274
                 }
             ],
             "answer_correct": null,
             "source_correct": null,
             "refusal_correct": true,
-            "response_time_seconds": 2.24
+            "response_time_seconds": 1.92
         },
         {
             "id": 24,
@@ -716,17 +601,12 @@
                     "document": "safeguarding_policy.pdf",
                     "page": 1,
                     "score": 0.386
-                },
-                {
-                    "document": "safeguarding_policy.pdf",
-                    "page": 2,
-                    "score": 0.374
                 }
             ],
             "answer_correct": null,
             "source_correct": null,
             "refusal_correct": true,
-            "response_time_seconds": 2.83
+            "response_time_seconds": 1.75
         },
         {
             "id": 25,
@@ -746,17 +626,12 @@
                     "document": "exams_policy.pdf",
                     "page": 2,
                     "score": 0.485
-                },
-                {
-                    "document": "attendance_policy.pdf",
-                    "page": 1,
-                    "score": 0.472
                 }
             ],
             "answer_correct": null,
             "source_correct": null,
             "refusal_correct": true,
-            "response_time_seconds": 3.2
+            "response_time_seconds": 2.58
         },
         {
             "id": 26,
@@ -776,17 +651,12 @@
                     "document": "exams_policy.pdf",
                     "page": 1,
                     "score": 0.395
-                },
-                {
-                    "document": "admissions_policy.pdf",
-                    "page": 1,
-                    "score": 0.388
                 }
             ],
             "answer_correct": null,
             "source_correct": null,
             "refusal_correct": true,
-            "response_time_seconds": 2.22
+            "response_time_seconds": 1.81
         },
         {
             "id": 27,
@@ -806,17 +676,12 @@
                     "document": "safeguarding_policy.pdf",
                     "page": 2,
                     "score": 0.45
-                },
-                {
-                    "document": "exams_policy.pdf",
-                    "page": 2,
-                    "score": 0.43
                 }
             ],
             "answer_correct": null,
             "source_correct": null,
             "refusal_correct": true,
-            "response_time_seconds": 3.55
+            "response_time_seconds": 1.76
         },
         {
             "id": 28,
@@ -836,17 +701,12 @@
                     "document": "safeguarding_policy.pdf",
                     "page": 1,
                     "score": 0.378
-                },
-                {
-                    "document": "safeguarding_policy.pdf",
-                    "page": 2,
-                    "score": 0.378
                 }
             ],
             "answer_correct": null,
             "source_correct": null,
             "refusal_correct": true,
-            "response_time_seconds": 2.25
+            "response_time_seconds": 1.73
         },
         {
             "id": 29,
@@ -866,17 +726,12 @@
                     "document": "safeguarding_policy.pdf",
                     "page": 2,
                     "score": 0.438
-                },
-                {
-                    "document": "fees_policy.pdf",
-                    "page": 1,
-                    "score": 0.418
                 }
             ],
             "answer_correct": null,
             "source_correct": null,
             "refusal_correct": true,
-            "response_time_seconds": 2.79
+            "response_time_seconds": 1.84
         },
         {
             "id": 30,
@@ -896,17 +751,12 @@
                     "document": "it_use_policy.pdf",
                     "page": 1,
                     "score": 0.457
-                },
-                {
-                    "document": "it_use_policy.pdf",
-                    "page": 1,
-                    "score": 0.445
                 }
             ],
             "answer_correct": null,
             "source_correct": null,
             "refusal_correct": true,
-            "response_time_seconds": 3.02
+            "response_time_seconds": 2.33
         }
     ]
 }

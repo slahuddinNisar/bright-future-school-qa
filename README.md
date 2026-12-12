@@ -230,3 +230,50 @@ These automated keyword and retrieval checks are approximate measures and do not
 ### Limitations
 
 The evaluation uses a small sample of generated school policies. Results may vary with changes to the language model, retrieval system, or evaluation questions. The scores should not be interpreted as a guarantee of perfect accuracy.
+
+
+
+
+
+
+## Task 4: Token Usage, Latency and Cost Optimization
+
+The application records Groq API token usage and response latency in
+`data/usage_logs.jsonl`.
+
+### Optimization tested
+
+The original configuration retrieved 3 document chunks.
+The optimized configuration retrieves 2 chunks (`TOP_K = 2`).
+
+### Before-and-after results
+
+| Metric | Before (3 chunks) | After (2 chunks) |
+|---|---:|---:|
+| Logged API requests | 24 | 24 |
+| Average input tokens | 491.46 | 394.17 |
+| Average total tokens | 636.21 | 530.92 |
+| Total tokens | 15,269 | 12,742 |
+| Average API latency | 0.650 sec | 0.731 sec |
+| Answer accuracy | 100% | 100% |
+| Source accuracy | 100% | 95.45% |
+| Refusal accuracy | 100% | 100% |
+
+### Decision and trade-off
+
+Reducing retrieved chunks from 3 to 2 lowered average input tokens
+by approximately 19.8% and average total tokens by approximately 16.6%.
+
+However, average API latency increased slightly, and source accuracy
+decreased to 95.45%.
+
+The optimization reduces token usage but introduces a small retrieval
+quality trade-off. Three chunks may be preferable when source accuracy
+is the priority.
+
+### Measurement limitations
+
+Token counts come from the Groq API usage information.
+API latency measures the language-model request, not the full application
+response time. Token reduction is used as a cost proxy; monetary cost
+has not been calculated.
