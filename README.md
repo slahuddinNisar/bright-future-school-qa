@@ -308,3 +308,17 @@ The detailed security test cases, observed results, pass/partial-pass outcomes, 
 Prompt-injection protection is not guaranteed. The application requires further security testing and stronger document-ingestion controls. The current tests do not prove complete protection against malicious documents or all possible attacks.
 
 The school policy PDFs are generated sample documents and are not official school policies.
+
+
+
+
+
+
+
+## Live Application
+
+The Bright Future School Policy Assistant is deployed on Streamlit Community Cloud.
+
+**Live App:** https://bright-future-school-appgit-bgf4yawkhhhs6iqbd8d2y3.streamlit.app/
+
+The application uses generated sample school policies for demonstration only. It must not be used for real school decisions.
