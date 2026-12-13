@@ -1,4 +1,5 @@
 
+import os
 import streamlit as st
 
 from ask_policy import (
@@ -8,15 +9,27 @@ from ask_policy import (
     SCORE_THRESHOLD
 )
 
+# Page configuration
 st.set_page_config(
     page_title="Bright Future School Policy Assistant",
     page_icon="📚",
     layout="centered"
 )
 
+# Read the API key from Streamlit Cloud Secrets.
+# Locally, ask_policy.py can continue using the .env file.
+try:
+    groq_api_key = st.secrets.get("GROQ_API_KEY")
+    if groq_api_key:
+        os.environ["GROQ_API_KEY"] = groq_api_key
+except Exception:
+    pass
+
+# Application heading
 st.title("📚 Bright Future School")
 st.subheader("School Policy Question-Answering Assistant")
 
+# Important demo warning
 st.warning(
     "DEMO ONLY: The school policy documents are generated sample "
     "documents, not official school policies. Do not use this app "
@@ -28,6 +41,7 @@ st.write(
     "Answers are based only on the provided sample documents."
 )
 
+# Question input
 question = st.text_area(
     "Enter your question:",
     placeholder="For example: What is the school attendance policy?",
@@ -35,7 +49,9 @@ question = st.text_area(
     height=100
 )
 
+# Process the question
 if st.button("Ask Question", type="primary"):
+
     is_valid, message = validate_question(question)
 
     if not is_valid:
@@ -43,6 +59,7 @@ if st.button("Ask Question", type="primary"):
 
     else:
         with st.spinner("Searching policy documents..."):
+
             try:
                 results = retrieve_chunks(message)
 
@@ -74,8 +91,10 @@ if st.button("Ask Question", type="primary"):
                     "your question. Please check the application "
                     "configuration and try again."
                 )
+
                 print(f"Application error: {error}")
 
+# Footer
 st.divider()
 
 st.caption(
