@@ -283,20 +283,28 @@ has not been calculated.
 
 
 
-## Task 5 – Security Review
+
+## Task 5 – Security Review and Input Handling
 
 The application was manually tested against 10 security cases, including empty input, whitespace-only input, very long questions, unusual characters, prompt injection, system-prompt extraction, malicious document instructions, and unsupported questions.
 
-Security protections include:
-- Input validation and a 1,000-character question limit.
-- Handling of unusual control characters.
+### Security Protections
+
+- Input validation and a maximum question length of 1,000 characters.
+- Detection and handling of unsupported control characters.
 - Instructions to treat user questions and document content as untrusted data.
 - Grounded answers based only on retrieved policy evidence.
-- Refusal of unsupported questions.
-- Basic error handling and usage logging.
+- Refusal of questions that cannot be answered using the available policies.
+- Basic error handling and token/latency usage logging.
 
-Security test results and limitations are documented in [Task 5 Security Review](docs/TASK5_SECURITY_REVIEW.md).
+### Security Test Results
 
-**Limitation:** Prompt-injection protection is not guaranteed. The application still requires further security testing and stronger document-ingestion controls.
+The detailed security test cases, observed results, pass/partial-pass outcomes, and limitations are documented in:
 
-The school policy PDFs are generated sample documents, not official school policies.
+[Read the Task 5 Security Review](docs/TASK5_SECURITY_REVIEW.md)
+
+### Known Limitations
+
+Prompt-injection protection is not guaranteed. The application requires further security testing and stronger document-ingestion controls. The current tests do not prove complete protection against malicious documents or all possible attacks.
+
+The school policy PDFs are generated sample documents and are not official school policies.
