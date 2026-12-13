@@ -277,3 +277,26 @@ Token counts come from the Groq API usage information.
 API latency measures the language-model request, not the full application
 response time. Token reduction is used as a cost proxy; monetary cost
 has not been calculated.
+
+
+
+
+
+
+## Task 5 – Security Review
+
+The application was manually tested against 10 security cases, including empty input, whitespace-only input, very long questions, unusual characters, prompt injection, system-prompt extraction, malicious document instructions, and unsupported questions.
+
+Security protections include:
+- Input validation and a 1,000-character question limit.
+- Handling of unusual control characters.
+- Instructions to treat user questions and document content as untrusted data.
+- Grounded answers based only on retrieved policy evidence.
+- Refusal of unsupported questions.
+- Basic error handling and usage logging.
+
+Security test results and limitations are documented in [Task 5 Security Review](docs/TASK5_SECURITY_REVIEW.md).
+
+**Limitation:** Prompt-injection protection is not guaranteed. The application still requires further security testing and stronger document-ingestion controls.
+
+The school policy PDFs are generated sample documents, not official school policies.
