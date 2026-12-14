@@ -321,4 +321,7 @@ The Bright Future School Policy Assistant is deployed on Streamlit Community Clo
 
 **Live App:** https://bright-future-school-appgit-bgf4yawkhhhs6iqbd8d2y3.streamlit.app/
 
+### Important Usage Notice
+
+This application answers questions only using the provided generated sample school policy documents. These documents are not official school policies. The application is for demonstration purposes only and must not be used to make real school decisions.
 The application uses generated sample school policies for demonstration only. It must not be used for real school decisions.
